@@ -1,7 +1,7 @@
 # Hi, I'm Oke Precious Oluwanifemi 👋🏽
 **Machine Learning Engineer | Production ML Systems, Technical Design Docs & Model Evaluation**
 
-I design, deploy, and audit end-to-end machine learning systems—bridging data ingestion contracts, API specifications, model evaluation harnesses, cloud deployment, and production monitoring. My work emphasizes **deterministic reliability, explainability, and clear engineering documentation** so teams can build and operate systems safely.
+I design, deploy, and audit end-to-end machine learning systems bridging data ingestion contracts, API specifications, model evaluation harnesses, cloud deployment, and production monitoring. My work emphasizes **deterministic reliability, explainability, and clear engineering documentation** so teams can build and operate systems safely.
 
 ---
 
