@@ -1,106 +1,81 @@
 # Hi, I'm Oke Precious Oluwanifemi 👋🏽
+**Machine Learning Engineer | Production ML Systems, Technical Design Docs & Model Evaluation**
 
-**Machine Learning Engineer focused on production-ready AI systems**
-
-I design and deploy end-to-end machine learning systems, covering data processing, model development, API serving, cloud deployment, and persistence. My work emphasizes scalability, explainability, and real-world impact.
-
----
-
-## 🛠️ Core Skills
-
-### Machine Learning and AI
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-CNNs%20%7C%20LSTMs%20%7C%20Transformers-blue)
-![Recommender Systems](https://img.shields.io/badge/Recommender%20Systems-RL%20%7C%20Collaborative-orange)
-![NLP](https://img.shields.io/badge/NLP%20%26%20LLMs-RAG%20%7C%20LangChain%20%7C%20HuggingFace-yellow)
-![XAI](https://img.shields.io/badge/Explainable%20AI-SHAP-success)
-
-### Backend, Cloud, and MLOps
-![FastAPI](https://img.shields.io/badge/FastAPI-Production-009688?logo=fastapi)
-![Flask](https://img.shields.io/badge/Flask-Backend-000000?logo=flask)
-![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker)
-![Azure](https://img.shields.io/badge/Azure-Container_Apps-0089D6?logo=microsoft-azure&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-Cloud_Computing-4285F4?logo=google-cloud&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-2088FF?logo=github-actions&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-Tracking-blueviolet)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Relational_DB-4169E1?logo=postgresql&logoColor=white)
-![Vector DB](https://img.shields.io/badge/Databases-Pinecone%20%7C%20Firestore-lightgrey)
-
-### Languages and Tools
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-ML-red)
-![Data Science](https://img.shields.io/badge/Data-Pandas%20%7C%20NumPy%20%7C%20Scikit--learn-150458)
+I design, deploy, and audit end-to-end machine learning systems—bridging data ingestion contracts, API specifications, model evaluation harnesses, cloud deployment, and production monitoring. My work emphasizes **deterministic reliability, explainability, and clear engineering documentation** so teams can build and operate systems safely.
 
 ---
 
-## 🚀 Featured Projects
-
-### Credit-Scout: AI Risk Engine and Compliance Reporter  
-**FastAPI | TensorFlow (LSTM) | SHAP | Groq LLMs | PostgreSQL | Azure Container Apps | Docker**  
-* Architected and deployed a real-time financial risk assessment platform hosted on Azure Container Apps with an optimized **~630ms average end-to-end response latency**.
-* Integrated an asynchronous FastAPI backend with a persistent PostgreSQL database (`SQLAlchemy`) to automate transactional risk classification and log secure compliance audit trails.
-* Combined SHAP Explainable AI feature attributions with Groq-powered LLMs to dynamically generate automated regulatory "Notices of Adverse Action".  
-🔗 **[GitHub Repo](https://github.com/okefemi12/credit-scout-risk-engine)** | 🌐 **[Live Azure Application](https://credit-scout-app.purpledesert-dd796257.southafricanorth.azurecontainerapps.io/)**
+## 🛠️ Core Engineering & Documentation Strengths
+- **Architecture & Technical Writing:** Technical design documents, architecture decision records (ADRs), FastAPI/REST API specifications, data pipeline/ETL documentation, and rollback runbooks.
+- **ML & Evaluation Harnesses:** Out-of-sample calibration (Brier, log-loss, ECE), Population Stability Index (PSI) drift monitoring, SHAP explainability, static security evaluation (Bandit), LLM/VLM fine-tuning (LoRA/QLoRA, 4-bit NF4).
+- **Backend, Cloud & MLOps:** Python, PyTorch, TensorFlow, XGBoost, FastAPI, Flask, Docker, Azure Container Apps, GCP, GitHub Actions, MLflow, PostgreSQL / Supabase, Pinecone.
 
 ---
 
-### Student Success Chatbot (ACE Bot)  
-**LangChain RAG | Pinecone Vector DB | XGBoost | Flask | Docker**  
-* Architected a Dockerized LangChain/Pinecone RAG pipeline and an XGBoost predictive engine (94.4% accuracy, 0.88 AUC) to automate multi-modal evaluation and performance forecasting for 30+ students at Babcock University.
-* Engineered a resilient, sub-200ms TTS streaming service bypassing rate limits via automated API rotation, and calibrated the LLM against Bloom’s Taxonomy to guarantee cognitively balanced pedagogical responses.  
-🔗 **[GitHub Repo](https://github.com/okefemi12/student-success-chatbot)** | 🔗 **[Live Application](https://student-success-backend.onrender.com/test)**  (**CREDENTIALS**: **Email**: acebot.demo2026@gmail.com  **Password**: 123456)
+## 🚀 Featured Production Systems
+
+### Hitrate — Sports Prediction SaaS & Automated Drift-Gated Pipeline *(Private Repo / Live)*
+`Python` `Elo/xG` `Supabase Postgres` `GitHub Actions` `Drift Monitoring`
+- Engineered a production prediction pipeline with **idempotent Supabase Postgres upserts** and **completeness gates** (row-count deltas and 95th-percentile freshness thresholds) to block bad upstream feeds before recalibration.
+- Implemented **immutable snapshot manifests** (table version tag, schema hash, row-count checksum, weights digest, Git SHA) for atomic rollback on schema shifts.
+- Logs out-of-sample **PSI (<0.2), Brier score, log-loss, and calibration buckets** as queryable Postgres rows for automated CI/CD regression diffs and Telegram alerts.
+
+### Credit-Scout — AI Risk Engine & Compliance Reporter
+`FastAPI` `TensorFlow (LSTM)` `SHAP` `Groq LLMs` `PostgreSQL` `Azure Container Apps` `Docker`
+- Architected and deployed a real-time financial risk engine on Azure Container Apps (~630ms average end-to-end latency) with documented **FastAPI contracts** and persistent **PostgreSQL audit trails** (SQLAlchemy).
+- Paired **SHAP feature attributions** with Groq-powered LLMs to generate deterministic, regulatory-compliant *Notices of Adverse Action*—bridging model outputs with stakeholder-ready explanations.
+- 🔗 [GitHub Repo](https://github.com/okefemi12/credit-scout-risk-engine) | 🌐 Live Azure Application
+
+### Multi-Model AI E-Commerce Recommender System
+`From-Scratch Transformer (SASRec)` `Offline RL (DQN)` `TFLite` `FastAPI` `Docker` `MLflow` `GitHub Actions`
+- Built a multi-stage recommendation pipeline combining collaborative filtering, content-based models, sequential Transformers built from scratch, and a Transformer-DQN decision layer (**<10ms / sub-50ms inference** via TFLite & FastAPI).
+- Standardized **CI/CD gating, Dockerized serving, and MLflow experiment tracking** for reproducible benchmark comparison.
+- 🔗 [GitHub Repo](https://github.com/okefemi12/ecommerce-recommender-system) | 🔗 Live Demo
+
+### Alpha Trader — Automated Crypto Execution & Circuit-Breaker System *(Live)*
+`Azure Container Apps` `Gemini Flash` `FinTech` `Monitoring`
+- Built a live automated trading dashboard with a **Gemini Flash news-sentiment circuit breaker**, tracking **trigger precision, false-halt rate, and realized-vs-expected volatility** during halted market windows.
+
+### Student Success Chatbot (ACE Bot)
+`LangChain RAG` `Pinecone` `XGBoost` `Flask` `Docker`
+- Architected a Dockerized LangChain/Pinecone RAG pipeline and XGBoost predictor (**94.4% accuracy, 0.88 AUC**) supporting 30+ students at Babcock University; co-authored the peer-reviewed journal manuscript.
+- Engineered sub-200ms TTS streaming with automated API-rotation failover and Bloom’s Taxonomy calibration.
+- 🔗 [GitHub Repo](https://github.com/okefemi12/student-success-chatbot)
 
 ---
 
-### Multi-Model AI E-Commerce Recommender System  
-**Hybrid Reinforcement Learning | Transformers | FastAPI | Docker | MLflow | GitHub Actions**  
-* Production-grade recommendation engine optimizing long-term user value through a multi-stage pipeline combining collaborative filtering, content-based models, sequential transformers, and a reinforcement learning decision layer.
-* Implemented robust MLOps practices, utilizing Docker for containerization and GitHub Actions for automated CI/CD workflows.  
-🔗 **[GitHub Repo](https://github.com/okefemi12/ecommerce-recommender-system)** | 🔗 **[Live Demo](https://hybrid-rec.vercel.app/)**
+## 🔬 Evaluation Harnesses, Security & Research
+
+### Secure Code Agent — `oke39/llama3-8b-secure-code` (Jack)
+`LLM Fine-Tuning` `Unsloth/TRL` `Bandit Static Analysis` `Security Eval`
+- Fine-tuned Llama-3 8B on paired vulnerable-vs-fixed Python code and evaluated outputs with automated **Bandit static-analysis harnesses** (**88% pass rate**), publishing quantized GGUF weights.
+- 🤖 [Hugging Face Model](https://huggingface.co/oke39/llama3-8b-secure-code)
+
+### MedGemma Forensic Agent — Detecting Medical Deepfakes
+`MedGemma 1.5 (4B)` `PEFT/LoRA` `4-bit NF4` `Hugging Face Spaces`
+- Fine-tuned Google’s MedGemma 1.5 (4B) VLM on **3,945 labeled CT scans** to detect generative injections (**94.3% accuracy, 3.2% FPR, 0.34s inference**) with reproducible evaluation manifests and a deployed clinical dashboard.
+- 📊 Kaggle Writeup & Code | 🤖 [Hugging Face Model](https://huggingface.co/oke39) | 🖥️ Live Dashboard
+
+### NFL Big Data Bowl 2027 — *What a Tenth of a Second at the Combine Buys on Sundays*
+`Tracking Analytics` `Statistical Audits` `Stress Testing` `Reproducibility`
+- Audited 10 Hz Combine sensor tracking vs. NFL game speed across **510 rookies** (2023–2025 classes), showing WR/TE top speed carries into games (partial r = 0.54, route-standardized 0.45, +0.08 out-of-sample R²) while linemen show no detectable speed/get-off link.
+- Built a self-auditing public notebook with permutation noise checks, ~122-test accounting, and explicit null-result reporting rather than overclaiming.
+- 📝 [Kaggle Writeup](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/writeups/what-a-tenth-of-a-second-at-the-combine-buys-on-su) | 💻 [Kaggle Notebook](https://www.kaggle.com/code/okeoluwanifemi/bdb-2027-combine-speed-vs-nfl-game-speed)
+
+### NFL Big Data Bowl (Prior) — Ball Pursuit Efficiency (BPE)
+`XGBoost` `LSTM` `Transformers` `Spatial Tracking`
+- Designed the custom **Ball Pursuit Efficiency (BPE)** metric and ensemble pipeline (4.425 RMSE) on 10 Hz player tracking data, backed by an analytical technical writeup.
+- 🔗 [GitHub Repo](https://github.com/okefemi12/ball-pursuit-efficiency-nfl) | 📊 [Kaggle](https://www.kaggle.com/okeoluwanifemi)
 
 ---
 
-## 🔬 Research and Competitions
-
-### MedGemma Forensic Agent: Detecting Medical Deepfakes  
-**MedGemma 1.5 (4B) | LoRA (PEFT) | 4-bit Quantization | Hugging Face**  
-* Fine-tuned Google's MedGemma 1.5 (4B) vision-language model using PEFT/LoRA and 4-bit NF4 quantization to detect and localize Stable Diffusion/CT-GAN generative injections in CT/MRI scans.
-* Achieved 94.3% forgery detection accuracy with a 3.2% false positive rate (0.34s inference time), deploying an interactive clinical forensic dashboard via Hugging Face Spaces.  
-📊 **[Kaggle Writeup & Code](https://www.kaggle.com/code/okeoluwanifemi/medgemma-forensic-agent-deepfake-detection)** | 🤖 **[Hugging Face Model](https://huggingface.co/oke39/medgemma-4b-forensic-agent)** | 🖥️ **[Live Dashboard](https://huggingface.co/spaces/oke39/MedGemma-Forensic-Dashboard)**
+## 📜 Certifications & Education
+- **B.Sc. Computer Science** — Babcock University
+- **IBM Machine Learning Professional Certificate** — Coursera
 
 ---
 
-### NFL Big Data Bowl Player Movement Prediction  
-**Ensemble Learning | XGBoost | LSTM | Transformers**  
-* Designed a novel metric called Ball Pursuit Efficiency (BPE) using ensemble deep learning models on NFL spatial player tracking data.  
-📊 **[Kaggle Notebook](https://www.kaggle.com/code/okeoluwanifemi/nfl-prediction)** | 🎥 **[Video Demo](https://youtu.be/M6CLhlZFp0M)**
+## 📫 Connect
+[LinkedIn](https://www.linkedin.com/in/oluwanifemi-precious-oke-135623321) · [Portfolio](https://my-portfolio-phi-one-10.vercel.app/) · [Kaggle](https://www.kaggle.com/okeoluwanifemi) · [Hugging Face](https://huggingface.co/oke39)
 
----
-
-## 🌍 Open Source and Model Fine-Tuning
-
-### Secure Code Agent (Llama-3 8B)  
-**LLM Fine-Tuning | Cybersecurity**  
-* Fine-tuned Llama-3 to detect and fix common security vulnerabilities in Python code, achieving an 88 percent Bandit static analysis pass rate.  
-🤖 **[Hugging Face Model](https://huggingface.co/oke39/llama3-8b-secure-code)** | 👤 **[Hugging Face Profile](https://huggingface.co/oke39)**
-
----
-
-## 📜 Certifications
-
-- **IBM Machine Learning Professional Certificate**  
-  🔗 [View Credential](https://coursera.org/share/95d5dcd25e20acf902f38222ae6a4b33)
-
----
-
-## 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/oluwanifemi-precious-oke-135623321/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-000000?logo=vercel)](https://my-portfolio-phi-one-10.vercel.app/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Profile-20BEFF?logo=kaggle)](https://www.kaggle.com/okeoluwanifemi)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?logo=github)](https://github.com/okefemi12)
-
-<br>
-
-> *Building scalable machine learning systems, not just models.*
+*Building reliable, well-documented ML systems—not just models.*
