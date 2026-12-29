@@ -5,10 +5,34 @@ I design, deploy, and audit end-to-end machine learning systems—bridging data 
 
 ---
 
-## 🛠️ Core Engineering & Documentation Strengths
+## 🛠️ Core Stack & Engineering Strengths
+
 - **Architecture & Technical Writing:** Technical design documents, architecture decision records (ADRs), FastAPI/REST API specifications, data pipeline/ETL documentation, and rollback runbooks.
 - **ML & Evaluation Harnesses:** Out-of-sample calibration (Brier, log-loss, ECE), Population Stability Index (PSI) drift monitoring, SHAP explainability, static security evaluation (Bandit), LLM/VLM fine-tuning (LoRA/QLoRA, 4-bit NF4).
-- **Backend, Cloud & MLOps:** Python, PyTorch, TensorFlow, XGBoost, FastAPI, Flask, Docker, Azure Container Apps, GCP, GitHub Actions, MLflow, PostgreSQL / Supabase, Pinecone.
+
+### Machine Learning and AI
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-PyTorch%20%7C%20TensorFlow-blue)
+![Recommender Systems](https://img.shields.io/badge/Recommender%20Systems-SASRec%20%7C%20DQN-purple)
+![NLP](https://img.shields.io/badge/NLP%20%26%20LLMs-RAG%20%7C%20LangChain%20%7C%20HuggingFace-yellow)
+![XAI](https://img.shields.io/badge/Explainable%20AI-SHAP-success)
+
+### Backend, Cloud, and MLOps
+![FastAPI](https://img.shields.io/badge/FastAPI-Production-009688?logo=fastapi)
+![Flask](https://img.shields.io/badge/Flask-Backend-000000?logo=flask)
+![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker)
+![Azure](https://img.shields.io/badge/Azure-Container_Apps-0089D6?logo=microsoft-azure&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-Cloud_Computing-4285F4?logo=google-cloud&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-2088FF?logo=github-actions&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-Tracking-blueviolet)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Relational_DB-4169E1?logo=postgresql&logoColor=white)
+![Vector DB](https://img.shields.io/badge/Databases-Pinecone%20%7C%20Firestore-lightgrey)
+
+### Languages and Tools
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep_Learning-EE4C2C?logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-ML_Systems-FF6F00?logo=tensorflow&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-Gradient_Boosting-189AB4)
+![Data Science](https://img.shields.io/badge/Data_Science-Pandas%20%7C%20NumPy%20%7C%20Scikit--learn-150458)
 
 ---
 
@@ -21,10 +45,11 @@ I design, deploy, and audit end-to-end machine learning systems—bridging data 
 - Logs out-of-sample **PSI (<0.2), Brier score, log-loss, and calibration buckets** as queryable Postgres rows for automated CI/CD regression diffs and Telegram alerts.
 
 ### Credit-Scout — AI Risk Engine & Compliance Reporter
-`FastAPI` `TensorFlow (LSTM)` `SHAP` `Groq LLMs` `PostgreSQL` `Azure Container Apps` `Docker`
-- Architected and deployed a real-time financial risk engine on Azure Container Apps (~630ms average end-to-end latency) with documented **FastAPI contracts** and persistent **PostgreSQL audit trails** (SQLAlchemy).
-- Paired **SHAP feature attributions** with Groq-powered LLMs to generate deterministic, regulatory-compliant *Notices of Adverse Action*—bridging model outputs with stakeholder-ready explanations.
-- 🔗 [GitHub Repo](https://github.com/okefemi12/credit-scout-risk-engine) | 🌐 Live Azure Application
+**FastAPI | TensorFlow (LSTM) | SHAP | Groq LLMs | PostgreSQL | Azure Container Apps | Docker**
+- Architected and deployed a real-time financial risk assessment platform hosted on Azure Container Apps with an optimized **~630ms average end-to-end response latency**.
+- Integrated an asynchronous FastAPI backend with a persistent PostgreSQL database (`SQLAlchemy`) to automate transactional risk classification and log secure compliance audit trails.
+- Combined **SHAP Explainable AI** feature attributions with Groq-powered LLMs to dynamically generate automated regulatory "Notices of Adverse Action".
+- 🔗 **[GitHub Repo](https://github.com/okefemi12/credit-scout-risk-engine)** | 🌐 **[Live Azure Application](https://credit-scout-app.purpledesert-dd796257.southafricanorth.azurecontainerapps.io/)**
 
 ### Multi-Model AI E-Commerce Recommender System
 `From-Scratch Transformer (SASRec)` `Offline RL (DQN)` `TFLite` `FastAPI` `Docker` `MLflow` `GitHub Actions`
@@ -37,7 +62,7 @@ I design, deploy, and audit end-to-end machine learning systems—bridging data 
 - Built a live automated trading dashboard with a **Gemini Flash news-sentiment circuit breaker**, tracking **trigger precision, false-halt rate, and realized-vs-expected volatility** during halted market windows.
 
 ### Student Success Chatbot (ACE Bot)
-`LangChain RAG` `Pinecone` `XGBoost` `Flask` `Docker`
+**LangChain RAG | Pinecone Vector DB | XGBoost | Flask | Docker**
 - Architected a Dockerized LangChain/Pinecone RAG pipeline and XGBoost predictor (**94.4% accuracy, 0.88 AUC**) supporting 30+ students at Babcock University; co-authored the peer-reviewed journal manuscript.
 - Engineered sub-200ms TTS streaming with automated API-rotation failover and Bloom’s Taxonomy calibration.
 - 🔗 [GitHub Repo](https://github.com/okefemi12/student-success-chatbot)
