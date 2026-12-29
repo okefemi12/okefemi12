@@ -39,18 +39,18 @@ I design, deploy, and audit end-to-end machine learning systems—bridging data 
 ## 🚀 Featured Production Systems
 
 ### Hitrate — Sports Prediction SaaS & Automated Drift-Gated Pipeline *(Live on Railway)*
-`Python` `Elo/xG` `Postgres` `Railway` `GitHub Actions` `Drift Monitoring`
-- Migrated from Azure Container Apps after credit exhaustion to **Railway** ([hitrate-production-d2428c5b.up.railway.app](https://hitrate-production-d2428c5b.up.railway.app)) without losing ingestion or calibration guarantees.
-- Engineered a production prediction pipeline with **idempotent Postgres upserts** and **completeness gates** (row-count deltas and 95th-percentile freshness thresholds) to block bad upstream feeds before recalibration.
+`Python` `Elo/xG` `PostgreSQL` `Azure Container Apps` `Railway` `GitHub Actions` `Drift Monitoring`
+- Originally deployed on **Azure Container Apps** with **PostgreSQL**, migrated to **Railway** ([hitrate-production-d2428c5b.up.railway.app](https://hitrate-production-d2428c5b.up.railway.app)) after credit exhaustion without losing ingestion or calibration guarantees.
+- Engineered a production prediction pipeline with **idempotent PostgreSQL upserts** and **completeness gates** (row-count deltas and 95th-percentile freshness thresholds) to block bad upstream feeds before recalibration.
 - Implemented **immutable snapshot manifests** (table version tag, schema hash, row-count checksum, weights digest, Git SHA) for atomic rollback on schema shifts.
 - Logs out-of-sample **PSI (<0.2), Brier score, log-loss, and calibration buckets** for automated CI/CD regression diffs and Telegram alerts.
 
 ### Credit-Scout — AI Risk Engine & Compliance Reporter *(Live on Hugging Face Spaces)*
-**FastAPI | TensorFlow (LSTM) | SHAP | Groq LLMs | PostgreSQL | Hugging Face Spaces | Docker**
-- Architected a real-time financial risk assessment platform (originally on Azure Container Apps, migrated to **Hugging Face Spaces**) with an optimized **~630ms average end-to-end response latency**.
+**FastAPI | TensorFlow (LSTM) | SHAP | Groq LLMs | PostgreSQL | Azure Container Apps | Hugging Face Spaces | Docker**
+- Architected a real-time financial risk assessment platform (originally on **Azure Container Apps**, migrated to **Hugging Face Spaces**) with an optimized **~630ms average end-to-end response latency**.
 - Integrated an asynchronous FastAPI backend with **PostgreSQL (`SQLAlchemy`)** to automate transactional risk classification and log immutable compliance audit trails.
 - Combined **SHAP Explainable AI** feature attributions with Groq-powered LLMs to dynamically generate automated regulatory "Notices of Adverse Action".
-- 🔗 **[GitHub Repo](https://github.com/okefemi12/credit-scout-risk-engine)** | 🌐 **Live HF Space** *(paste your exact Space URL here)*
+- 🔗 **[GitHub Repo](https://github.com/okefemi12/credit-scout-risk-engine)** | 🌐 **Live HF Space** *([LIVE LINK](https://huggingface.co/spaces/oke39/Credit-Scout-Live))*
 
 ### Multi-Model AI E-Commerce Recommender System
 `From-Scratch Transformer (SASRec)` `Offline RL (DQN)` `TFLite` `FastAPI` `Docker` `MLflow` `GitHub Actions`
@@ -58,9 +58,9 @@ I design, deploy, and audit end-to-end machine learning systems—bridging data 
 - Standardized **CI/CD gating, Dockerized serving, and MLflow experiment tracking** for reproducible benchmark comparison.
 - 🔗 [GitHub Repo](https://github.com/okefemi12/ecommerce-recommender-system) | 🔗 Live Demo
 
-### Alpha Trader — Automated Crypto Execution & Circuit-Breaker System *(Live on Render)*
-`Python` `PostgreSQL` `Render` `Gemini Flash` `FinTech` `Monitoring`
-- Built a live automated trading dashboard backed by **PostgreSQL** (migrated from Azure Container Apps to **Render**), featuring a **Gemini Flash news-sentiment circuit breaker**.
+### Alpha Trader — Automated Crypto Execution & Circuit-Breaker System *(Private Repo · Live on Render)*
+`Python` `PostgreSQL` `Azure Container Apps` `Render` `Gemini Flash` `FinTech` `Monitoring`
+- Built a live automated trading dashboard backed by **PostgreSQL** (originally on **Azure Container Apps**, migrated to **Render**), featuring a **Gemini Flash news-sentiment circuit breaker**.
 - Tracks **trigger precision, false-halt rate, and realized-vs-expected volatility** during halted market windows to keep execution risk auditable.
 
 
